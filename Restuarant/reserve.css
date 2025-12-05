@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Lumanosimo&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url('https://t3.ftcdn.net/jpg/01/22/69/14/360_F_122691496_AGLtR8hOvi3l0eliAFl2wuQZpup1dJde.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  font-family: 'Lumanosimo', cursive;
+}
+
+header {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 2em;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #d4d4d4;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px 100px;
+}
+
+.reserve {
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.reserve h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.reserve p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.reserve-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.2em;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1em;
+  font-family: 'Lumanosimo', cursive;
+  color: #333;
+}
+
+textarea {
+  resize: none;
+}
+
+.reserve-btn {
+  background-color: #ffffff;
+  color: #000;
+  font-size: 1.2em;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Lumanosimo', cursive;
+}
+
+.reserve-btn:hover {
+  background-color: #f1f1f1;
+  transform: scale(1.05);
+}
+
+@media (max-width: 700px) {
+  .reserve {
+    padding: 30px 20px;
+  }
+
+  .reserve h1 {
+    font-size: 2em;
+  }
+
+  label {
+    font-size: 1.1em;
+  }
+
+  input,
+  textarea {
+    font-size: 0.95em;
+  }
+}
